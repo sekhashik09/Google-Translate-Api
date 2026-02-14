@@ -2,7 +2,7 @@ import dotenv from 'dotenv';
 dotenv.config();
 
 import express from 'express';
-import rateLimit from 'express-rate-limit';
+// import rateLimit from 'express-rate-limit';
 import cors from 'cors';
 import Redis from 'ioredis';
 import fetch from 'node-fetch';
@@ -43,14 +43,14 @@ if (redis) {
 
 /* -------------- RATE LIMIT -------------- */
 
-app.use(
-  rateLimit({
-    windowMs: 60 * 1000,
-    max: 20,
-    standardHeaders: true,
-    legacyHeaders: false,
-  })
-);
+// app.use(
+//   rateLimit({
+//     windowMs: 60 * 1000,
+//     max: 20,
+//     standardHeaders: true,
+//     legacyHeaders: false,
+//   })
+// );
 
 /* ---------------- UTILS ---------------- */
 
